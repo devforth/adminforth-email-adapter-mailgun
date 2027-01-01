@@ -32,6 +32,7 @@ export default class EmailAdapterMailgun implements EmailAdapter {
     const client = mailgun.client({
       username: "api",
       key: this.options.apiKey,
+      timeout: 30_000,
       // baseUrl is accepted both as a host and as a full URL
       url: this.options.baseUrl
         ? `https://${this.options.baseUrl.replace(URL_SCHEME_RE, "")}`

@@ -1,10 +1,10 @@
 /**
- * Options for configuring the AWS SES email adapter plugin.
+ * Options for configuring the Mailgun email adapter.
  *
  * @interface AdapterOptions
- * @property {string} region - The AWS region where the SES service is hosted.
- * @property {string} accessKeyId - The access key ID for authenticating with AWS.
- * @property {string} secretAccessKey - The secret access key for authenticating with AWS.
+ * @property {string} apiKey - The API key of Mailgun.
+ * @property {string} domain - The domain which is set up in Mailgun.
+ * @property {string} [baseUrl] - The API address of your region, api.eu.mailgun.net for the EU. The default is api.mailgun.net.
  */
 export interface AdapterOptions {
   apiKey: string;
